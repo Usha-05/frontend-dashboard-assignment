@@ -1,0 +1,54 @@
+{
+  "widgets": [
+    {
+      "id": "w1",
+      "name": "Compliance Score",
+      "text": "Random text: CSPM compliance status overview."
+    },
+    {
+      "id": "w2",
+      "name": "Open Alerts",
+      "text": "Random text: Critical alerts count for today."
+    },
+    {
+      "id": "w3",
+      "name": "Asset Inventory",
+      "text": "Random text: Cloud assets by type."
+    },
+    {
+      "id": "w4",
+      "name": "Risk Heatmap",
+      "text": "Random text: Risk by severity and service."
+    },
+    {
+      "id": "w5",
+      "name": "IAM Anomalies",
+      "text": "Random text: Suspicious permission usage."
+    }
+  ],
+  "categories": [
+    {
+      "id": "c1",
+      "name": "CSPM Executive Dashboard",
+      "widgetIds": [
+        "w1",
+        "w2"
+      ]
+    },
+    {
+      "id": "c2",
+      "name": "Identity Posture",
+      "widgetIds": [
+        "w5"
+      ]
+    },
+    {
+      "id": "c3",
+      "name": "Asset Visibility",
+      "widgetIds": [
+        "w3",
+        "w4"
+      ]
+    }
+  ]
+}
