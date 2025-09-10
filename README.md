@@ -97,3 +97,4 @@ package.json
 ## Notes
 - This app uses local Redux state (no backend) as required.
 - Feel free to customize the initial JSON to mirror your own widget taxonomy.
+"# frontend-dashboard-assignment" 
